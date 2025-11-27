@@ -5,6 +5,9 @@ Welcome to **Tic-Tac-Toe (XO)** — a simple implementation of the classic game 
 ## 🚀 Project Overview
 This demo uses a 3x3 grid and includes win-condition checks, highlighting the winning pattern and a simple computer move algorithm.
 
+## 🌐 Live Demo
+[View Demo](https://issamsensi.github.io/XO/)
+
 ## 🌟 Features
 - Human vs computer gameplay
 - Win detection and highlighted winning pattern
